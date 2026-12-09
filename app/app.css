@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+html,
+body {
+  @apply bg-white dark:bg-gray-950;
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+}
+
+
+.container {
+  width: calc(100% - 2rem);
+  margin: 0px auto;
+  max-width: 1440px;
+  padding: 2rem 0rem;
+}
+
+.col1 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: center;
+}
+
+.col1 input {
+  border: 1px solid white;
+  padding: 4px 8px;
+}
+
+.col2 {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid white;
+  margin-right: 4px;
+}
